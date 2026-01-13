@@ -1,0 +1,716 @@
+@import url(//db.onlinewebfonts.com/c/cb6fde5f8d476108498229d866fd45a9?family=VAG+Rounded);
+
+@font-face { font-family: "VAG Rounded"; src: url("//db.onlinewebfonts.com/t/cb6fde5f8d476108498229d866fd45a9.eot"); src: url("//db.onlinewebfonts.com/t/cb6fde5f8d476108498229d866fd45a9.eot?#iefix") format("embedded-opentype"), url("//db.onlinewebfonts.com/t/cb6fde5f8d476108498229d866fd45a9.woff2") format("woff2"), url("//db.onlinewebfonts.com/t/cb6fde5f8d476108498229d866fd45a9.woff") format("woff"), url("//db.onlinewebfonts.com/t/cb6fde5f8d476108498229d866fd45a9.ttf") format("truetype"), url("//db.onlinewebfonts.com/t/cb6fde5f8d476108498229d866fd45a9.svg#VAG Rounded") format("svg"); }
+
+*{
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  box-sizing: border-box;
+  list-style: none;
+  scroll-behavior: smooth;
+  font-family: 'Be Vietnam', sans-serif;
+  --mainblue:#7ac7d2; 
+  
+}
+
+body, h1{
+  color: #003366;
+}
+
+.phoneNav{
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  border-bottom: 4px solid #5fb2be;
+  background-color:aliceblue;
+  align-items: center;
+}
+
+.phoneNav-container{
+  display: none;
+  height: 100%;
+}
+
+.phoneLogo{
+  text-align: left;
+  padding: 5%;
+}
+
+.phoneLogo img{
+  width: 60%;
+}
+
+.dropdownMenu{
+  width: 60px;
+  height: 60px;
+  border:none;
+  padding: 5px;
+  display: block;
+  margin: 10px;
+}
+
+.dropdownMenu div{
+  height: 4px;
+  margin: 5px 0;
+  border-radius: 10%;
+  transition: 0.3s; 
+}
+
+.line{
+  width: 35px;
+  background-color:#237683;
+  display: block;  
+}
+
+.dropdownContent{
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top:0;
+  bottom:0;
+  left:0;
+  right:0;
+  z-index: 10;
+  background-color: white;
+  height: 100%;
+  justify-content: center;
+}
+
+.dropdownContent a{
+  font-size: 36px;
+  padding: 1%;
+  color: #003366;
+  
+}
+
+.dropdownContent i{
+  position: absolute;
+  top:0;
+  right:0;
+  font-size: 40px;
+  padding: 5%;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  padding: 1.5%;
+  justify-content: space-between;
+  border-bottom: 4px solid #5fb2be;
+  background-color:aliceblue;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+nav img{
+  width: 65%;
+}
+
+nav ul{
+  display: flex;
+  
+}
+
+nav li{
+  padding:20px;
+}
+
+nav a{
+  color: #003366;
+  font-weight: bolder;
+  transition: opacity .4s linear, transform .4s linear;
+  font-size: 20px;
+}
+
+nav a:hover{
+  color:darkgray;
+  opacity: 0.4;
+}
+
+.imageHeader img{
+  width: 100%;
+  
+}
+
+.slideshow{
+  position: relative;
+  width: 100%;
+  height: auto;
+  text-align: center;
+  
+}
+
+.mySlides{
+  width: 100%;
+  max-height: 400px;
+  transition: 0.4s linear; 
+}
+
+.mySlides img{
+  width: 100%;
+  height: 400px;
+}
+
+.slideName{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 80px;
+  color: white;
+  font-family: "VAG Rounded";
+}
+
+#orderButton{
+  padding: 8px;
+  background-color:#5fb2be; 
+  border-radius: 5px;
+  color: white;
+  transition: 0.3s linear;
+ 
+}
+
+#orderButton:hover{
+  background-color:darkgrey;
+  
+  opacity: 1;
+}
+
+
+.topNav-container{
+  background-color: #5fb2be;
+  color: white;
+}
+
+.topNav{
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7%;
+  margin: 0% 6%;
+  align-items: center;
+  color: white;
+}
+
+.address a{
+  color: white;
+}
+
+.address a:hover{
+  color:beige;
+}
+
+.socialIcons{
+  display: flex;
+  
+}
+
+.socialIcons a{
+  color: #5fb2be;
+}
+
+.icon{
+  border: 2px solid #5fb2be;
+  padding: 2px 9px;
+  border-radius: 50%;
+  margin: 0% 5%;
+  background-color: white;
+  color: #5fb2be;
+}
+
+
+.section{
+  min-height: 90vh;
+  padding: 4% 10%;
+}
+
+.row-section{
+  display: block;
+  align-items: center;
+  
+}
+
+.homeLeft{
+  width: 50%;
+  padding: 0% 4%;
+}
+
+.homeLeft h1{
+  color:#003366;
+}
+
+.homeRight{
+  width: 50%;
+}
+
+.homeRight img{
+  width: 100%;
+}
+
+.homeLeft a{
+  margin-top: 5%;
+  padding: 1% 2%;
+  border-radius: 10px;
+  border: 1px solid #003366;
+  color: #003366;
+  font-size: 20px;
+  transition: .2s color linear, .2s background linear, .2s border-color linear;
+}
+
+.homeLeft a:hover{
+  background-color:#7ac7d2;
+  border:#7ac7d2;
+  color: white;
+}
+
+#homeLeft-h1{
+  margin-bottom: 3%;
+}
+
+
+/*linear-gradient(rgba(95, 178, 190, 1), rgba(0,0,0,0.1)),*/
+.parallax{
+  background-image: linear-gradient(rgba(92, 160, 170, 1), rgba(90, 160, 170,0.2)), url(mandro2.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 45vh;
+  
+}
+
+.flex-container{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+footer{
+  padding: 2%;
+  background-color:#3898a7;  
+}
+
+.footer-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footerSocial{
+  padding: 10px;
+}
+
+.footerSocial i{
+  border: 1px solid white;
+  padding: 4px 7px;
+  border-radius: 80%;
+  margin: 5px;
+  background-color:#5fb2be;
+  color: white;
+}
+
+.footerLinks{
+  display: flex;
+}
+
+.footerLinks a{
+  padding: 10px;
+  color: white;
+}
+
+.copyright{
+  color: lightgray;
+  padding-top: 1%;
+}
+
+.menuNav ul{
+  display: flex;
+  justify-content: center;
+  padding: 2%;
+  margin: 2% 0%;
+}
+
+.menuNav a{
+  color:white;
+  background-color: #5fb2be;
+  padding: 15px 20px;
+  margin: 10px;
+  transition: 0.3 linear;
+  border-radius: 10px;
+}
+
+.menuNav a:hover{
+  background-color: darkgray;
+}
+
+
+
+.bingsooMenu{
+  display: flex;
+  justify-content: left;
+  flex-wrap: wrap;
+}
+
+.section h1{
+  color: #003366;
+  padding-bottom: 10px;
+}
+
+.bingsooCard{
+  width: 30%;
+  border: 2px solid #003366;
+  margin: 1%;
+}
+
+.bingsooCard img{
+  width: 100%;
+  padding: 5%;
+}
+
+.bingsooCard-text{
+  padding: 2% 3%;
+}
+
+.menuArrow{
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  font-size: 50px;
+  margin: 1% 2%;
+  
+}
+
+.menuArrow i{
+  border-radius: 60px;
+  color: darkgray;
+  box-shadow: 0px 0px 15px 0px darkgray;
+  transition: 0.6 linear;
+}
+
+.menuArrow i:hover{
+  box-shadow: 0px 0px 20px 0px slategray;
+}
+
+#taroball{
+  background-color:beige;
+}
+
+.taroballMenu{
+  display: flex;
+  justify-content: center;
+  vertical-align: top; 
+}
+
+.taroballCombo{
+  text-align: left;
+  padding: 20px 50px;
+  min-height: 200px;
+}
+
+.taroballCombo p{
+  font-size: 22px;
+  text-align: left;
+}
+
+.taroballCombo h2{
+  text-align: left;
+}
+
+.drinkMenu{
+  display: flex; 
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.drinkContainer{
+  display: flex;
+  padding: 2%;
+  width: 30%;
+}
+
+.drinkContainer h2{
+  width: 100%;
+  height: 10%;
+}
+
+
+table td{
+  text-align: left;
+  padding: 3px 0px;
+  font-size: 17px;
+}
+
+table th{
+  text-align: left;
+  color:#237683;
+  
+}
+
+.locationHeader{
+  background-image: url(header.jpg);
+  background-size: cover;
+  min-height: 40vh;
+  position: relative;
+}
+
+.locationHeader h1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #003366;
+  font-size: 40px;
+
+}
+
+.hoursContainer h2{
+  text-align: left;
+  color: #237683;
+}
+
+.hoursContainer{
+  display: flex;
+  
+}
+
+.location-phone{
+  width: 60%;
+}
+
+.location-phoneText{
+  display: flex;
+}
+
+.location-section{
+  padding-right: 6%;
+  padding-top: 0%;
+}
+
+.hours{
+  width: 30%;
+}
+
+.locationImage img{
+  width: 100%;
+ 
+}
+
+.locationImage{
+  position: relative;
+  border: 2px solid #003366;
+  margin-bottom: 9%;
+  margin-top: 5%;
+}
+
+#getDirections{
+  opacity: 0;
+  transition: opacity 0.2s;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid #003366;
+  background-color: rgba(200, 200, 200, 0.7);
+  padding: 1%;
+  color:#003366;
+  
+}
+
+.locationImage:hover #getDirections{
+  opacity: 1;
+}
+
+
+.locationInfo{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  background-color: beige;
+  
+}
+
+.locationCovid{
+  display: flex;
+  align-items: center;
+  padding: 2%;
+}
+
+.locationCovid i{
+  padding: 0px 10px;
+  color:mediumseagreen;
+}
+
+.aboutHeader{
+  background-image: url(aboutheader.webp);
+  background-size: cover;
+  min-height: 40vh;
+  position: relative;
+}
+
+.aboutHeader h1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #003366;
+  font-size: 40px;
+}
+
+.about1{
+  margin: 3% 5%;
+}
+
+.about1-title h1{
+  color:#003366;
+}
+
+.about1-content{
+  margin: 2% 0%;
+  
+}
+
+.aboutParallax{
+  background-image: linear-gradient(rgba(92, 160, 170, 1), rgba(90, 160, 170,0.2)),url(mango4.png);
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 40vh;
+}
+
+
+.about1-content{
+  column-count: 2;
+  column-gap: 2%;
+}
+
+.about1-content p{
+  font-size: 18px;
+}
+
+.contactTitle{
+  font-size: 18px;
+  padding: 0% 15%;
+}
+
+label{
+  padding: 0px 10px;
+}
+
+form{
+  margin-top: 3%;
+  
+}
+
+.form-control{
+   width:60%;
+  margin-bottom: 2%;
+  text-align: left;
+  padding: 1%;
+  font-size: 16px;
+}
+
+form .submit{
+  background-color:#5fb2be;
+  border:none;
+  color: white;
+  font-size: 19px;
+  text-align: center;
+  letter-spacing:1px;
+  transition: 0.3s linear;
+}
+
+form .submit:hover{
+  background-color: darkgray;
+  cursor: pointer;
+}
+
+.blue{
+  color:#237683;
+}
+
+.sentTitle{
+  background-color: beige;
+  padding: 4% 2%;
+}
+
+.sentTitle p{
+  margin-bottom: 3%;
+}
+
+.sentTitle a{
+  padding: 0.5% 1%;
+  border: 2px solid gray;
+  color:white;
+  border-radius: 10px;
+  background-color: darkgray;
+}
+
+
+
+.hideme
+{
+    opacity:0;
+}
+
+table th {
+  text-align: left;
+  font-size: 24px;
+}
+table td{
+  padding-right: 30px;
+  text-align: left;
+}
+
+.price{
+  text-align: right;
+}
+
+
+
+@media(max-width:768px){
+  h1{
+    color: black;
+  }
+  
+  .topNav{
+    display: none;
+  } 
+
+  nav{
+    display: none;
+  }
+
+  .phoneNav-container{
+    display: block;
+  }
+
+}
+
+
+
+
+@media(min-width:992px){
+  h1{
+    color: black;
+  }
+  
+  .mySlides{
+  width: 100%;
+  max-height: 800px; 
+}
+
+}
+
+@media(min-width:1200px){
+  h1{
+    color: black;
+  }
+  
+  .mySlides{
+  width: 100%;
+  max-height: 950px; 
+}
+
+}
+
